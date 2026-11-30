@@ -26,24 +26,22 @@ export default function PodcastEpisodes(){
  const limited=max===-1?filtered:filtered.slice(0,max);
  return <main className="p-6 space-y-6 explorer">
   <header className="collection-header">
-   <p className="eyebrow">The Climatographers</p>
-   <h1>Climate Podcast Explorer</h1>
+   <p className="eyebrow">A curated collection from the Climatographers</p>
+   <h1>Climate Podcasts Knowledge Base</h1>
    <p className="collection-lead">Climate conversations selected for their relevance to a broad audience. Explore how ideas and debates across climate topics evolve over time.</p>
-   <p>Curated by the Climatographers, drawing on climate work dating to 1988 to support better understanding of climate risk, responses, and decisions.</p>
    <div className="newsletter-panel">
     <div>
      <h2>Know when there's something new to explore</h2>
-     <p>Get email updates about new additions to our knowledgebases, with selected highlights. Choose Podcasts, LinkedIn, Books, or occasional Climatographers' insights. We expect to send LinkedIn and Podcast updates about once a week.</p>
-     <p className="related-collection">Also explore our <a href="https://linkedin-knowledgebase.vercel.app/" target="_blank" rel="noopener noreferrer">Climate on LinkedIn Knowledgebase<span className="sr-only"> (opens in a new tab)</span></a> for curated climate posts and conversations. Prefer LinkedIn? <a href="https://www.linkedin.com/newsletters/climate-change-on-linkedin-7246276184802504704/" target="_blank" rel="noopener noreferrer">Follow our LinkedIn newsletter<span className="sr-only"> (opens in a new tab)</span></a>.</p>
+     <p>Get email updates about new additions to our knowledge bases so you'll know when to visit our <a href="https://linkedin-knowledgebase.vercel.app/">Climate Change on LinkedIn Knowledge Base</a>, our Climate Podcasts Knowledge Base, or our coming-soon Climate Books Knowledge Base.</p>
     </div>
-    <a className="newsletter-cta" href="https://forms.aweber.com/form/72/435611072.htm" target="_blank" rel="noopener noreferrer">Get email updates<span className="sr-only"> (opens signup form in a new tab)</span></a>
+    <a className="newsletter-cta" href="https://climatographer.optin.com/forms/a4cf10a5-03c1-4779-8f3c-af81d3ebd134" target="_blank" rel="noopener noreferrer">Get email updates<span className="sr-only"> (opens signup form in a new tab)</span></a>
    </div>
    <details className="collection-about">
-    <summary>About this collection and how to use it</summary>
+    <summary>About the Climatographers and this collection</summary>
     <div className="about-content">
      <h2>Climate expertise behind the collection</h2>
-     <p>Dr. Mark Trexler began working on climate change at the World Resources Institute in 1988 and founded a climate risk advisory firm in 1991. His work has included IPCC lead author and chapter editor roles. Laura Kosloff, J.D., brings environmental law and climate advisory experience. Together, they launched the Climatographers in 2012 and develop and curate the Climate Web.</p>
-     <p>These collections grow out of that ongoing work on climate risk, decision support, and Climate Chess. Learn more <a href="https://www.theclimateweb.com/climate-web-team/">about the Climatographers</a>, explore the <a href="https://www.theclimateweb.com/">Climate Web</a>, or visit our <a href="https://climatographer.com/">climate advisory website</a>.</p>
+     <p>The Climatographers began working on climate change at the World Resources Institute in 1988 and founded the first U.S.-based climate risk advisory firm in 1991. They launched the Climatographers in 2012 to work on climate risk decision support and Climate Chess.</p>
+     <p><a href="https://theclimatographers.com/">Learn more about the Climatographers</a>.</p>
      <p>The Climatographers listen to a lot of climate podcasts as part of our ongoing tracking of climate risk and our Climate Chess thinking. Many episodes offer limited new insight or speak to a very narrow audience. Here we select the conversations we think will be useful to a relatively broad audience.</p>
      <p>Together, these episodes make it possible to explore how conversations about numerous climate topics are evolving over time: which ideas gain traction, where disagreements persist, and how responses change as new evidence and events emerge.</p>
      <h2>Explore the collection</h2>
