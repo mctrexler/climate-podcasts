@@ -24,7 +24,7 @@ export default function PodcastEpisodes(){
   }).sort((a,b)=>chronologicalCompare(a,b,order));
  },[rows,series,tags,search,period,order]);
  const limited=max===-1?filtered:filtered.slice(0,max);
- return <main className="p-6 space-y-6 explorer">
+ return <main className="p-6 space-y-6 explorer knowledgebase-page">
   <header className="collection-header">
    <p className="eyebrow">A curated collection from the Climatographers</p>
    <div className="collection-title"><img src="/podcast-illustration.svg" width="72" height="72" alt="" /><h1>Climate Podcast Knowledgebase</h1></div>
@@ -57,7 +57,7 @@ export default function PodcastEpisodes(){
   </header>
   <p className="collection-instructions">Browse by podcast series or topic, search the collection, or select a date window. Read the preview on each card, then select <strong>Read summary</strong> for the full summary. Find the episode on your preferred podcast platform using its series, title, month, and year.</p>
   {error&&<p role="alert" className="feed-error">{error}</p>}
-  <section aria-label="Collection filters" className="grid gap-4 md:grid-cols-3">
+  <section aria-label="Collection filters" className="collection-filters grid gap-4 md:grid-cols-3">
    <div><h2 className="filter-label">Podcast series</h2><MultiSelect options={unique(rows.map(r=>r.series))} selected={series} onChange={setSeries} placeholder="All series" /></div>
    <div><h2 className="filter-label">Topics / tags</h2><MultiSelect options={unique(rows.flatMap(r=>r.tags))} selected={tags} onChange={setTags} placeholder="All topics" /></div>
    <div className="search-controls"><label htmlFor="search">Search collection</label><input id="search" value={search} onChange={e=>setSearch(e.target.value)} placeholder="Search titles, summaries, series..." />
@@ -68,21 +68,21 @@ export default function PodcastEpisodes(){
   </section>
   <p role="status">{loading?'Loading episodes...':`Showing ${limited.length} of ${filtered.length} matching records (${rows.length} published).`}</p>
   {!loading&&!error&&!limited.length&&<p>{rows.length?'No records match these filters.':'No episodes have been published yet.'}</p>}
-  <section aria-label="Episodes" className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{limited.map(r=><EpisodeCard key={r.id} row={r}/>)}</section>
+  <section aria-label="Episodes" className="collection-grid grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{limited.map(r=><EpisodeCard key={r.id} row={r}/>)}</section>
  </main>;
 }
 function EpisodeCard({row}){
  const ref=useRef(null),trigger=useRef(null),titleId=React.useId();
  function open(){ref.current.showModal();}
  function close(){ref.current.close();}
- return <article className="episode-card">
+ return <article className="episode-card collection-card">
   <p className="episode-series">{row.series||row.content_type||'Climate collection'}</p>
   <h2>{row.title}</h2>
   <p className="episode-date">{episodeDateLabel(row.date,row.date_precision)}</p>
   <p className="summary-preview">{row.summary.slice(0,220)}{row.summary.length>220?'…':''}</p>
   <div className="tag-list">{row.tags.map(t=><span key={t}>{t}</span>)}</div>
   <button ref={trigger} className="read-summary" aria-haspopup="dialog" onClick={open}>Read summary<span className="sr-only">: {row.title}</span></button>
-  <dialog ref={ref} aria-labelledby={titleId} className="summary-dialog" onClose={()=>trigger.current?.focus()}>
+  <dialog ref={ref} aria-labelledby={titleId} className="summary-dialog knowledgebase-dialog" onClose={()=>trigger.current?.focus()}>
    <button className="close-dialog" autoFocus onClick={close}>Close</button><p className="episode-series">{row.series}</p><h2 id={titleId}>{row.title}</h2>
    <p className="episode-date">{episodeDateLabel(row.date,row.date_precision)}</p><div className="full-summary">{row.summary}</div>
   </dialog>
