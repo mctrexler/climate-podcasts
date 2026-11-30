@@ -27,19 +27,11 @@ export default function PodcastEpisodes(){
  return <main className="p-6 space-y-6 explorer">
   <header className="collection-header">
    <p className="eyebrow">A curated collection from the Climatographers</p>
-   <h1>Climate Podcasts Knowledge Base</h1>
+   <h1>Climate Podcast Knowledge Base</h1>
    <p className="collection-lead">Climate conversations selected for their relevance to a broad audience. Explore how ideas and debates across climate topics evolve over time.</p>
-   <div className="newsletter-panel">
-    <div>
-     <h2>Know when there's something new to explore</h2>
-     <p>Get email updates about new additions to our knowledge bases so you'll know when to visit our <a href="https://linkedin-knowledgebase.vercel.app/">Climate Change on LinkedIn Knowledge Base</a>, our Climate Podcasts Knowledge Base, or our coming-soon Climate Books Knowledge Base.</p>
-    </div>
-    <a className="newsletter-cta" href="https://climatographer.optin.com/forms/a4cf10a5-03c1-4779-8f3c-af81d3ebd134" target="_blank" rel="noopener noreferrer">Get email updates<span className="sr-only"> (opens signup form in a new tab)</span></a>
-   </div>
    <details className="collection-about">
     <summary>About the Climatographers and this collection</summary>
     <div className="about-content">
-     <h2>Climate expertise behind the collection</h2>
      <p>The Climatographers began working on climate change at the World Resources Institute in 1988 and founded the first U.S.-based climate risk advisory firm in 1991. They launched the Climatographers in 2012 to work on climate risk decision support and Climate Chess.</p>
      <p><a href="https://theclimatographers.com/">Learn more about the Climatographers</a>.</p>
      <p>The Climatographers listen to a lot of climate podcasts as part of our ongoing tracking of climate risk and our Climate Chess thinking. Many episodes offer limited new insight or speak to a very narrow audience. Here we select the conversations we think will be useful to a relatively broad audience.</p>
@@ -59,7 +51,15 @@ export default function PodcastEpisodes(){
      <p className="collection-note">This is a selective collection, not a comprehensive podcast directory. AI-assisted summaries help you decide what to listen to; the full episodes provide the complete discussion.</p>
     </div>
    </details>
+   <div className="updates-panel">
+    <div>
+     <h2>Know when there's something new to explore</h2>
+     <p>Get email updates about new additions to our knowledge bases so you'll know when to visit our <a href="https://linkedin-knowledgebase.vercel.app/">Climate Change on LinkedIn Knowledge Base</a>, our Climate Podcast Knowledge Base, or our coming-soon Climate Books Knowledge Base.</p>
+    </div>
+    <a className="updates-cta" href="https://climatographer.optin.com/forms/a4cf10a5-03c1-4779-8f3c-af81d3ebd134" target="_blank" rel="noopener noreferrer">Get email updates<span className="sr-only"> (opens signup form in a new tab)</span></a>
+   </div>
   </header>
+  <p className="collection-instructions">Browse by podcast series or topic, search the collection, or select a date window. Read the preview on each card, then select <strong>Read summary</strong> for the full summary. Find the episode on your preferred podcast platform using its series, title, month, and year.</p>
   {error&&<p role="alert" className="feed-error">{error}</p>}
   <section aria-label="Collection filters" className="grid gap-4 md:grid-cols-3">
    <div><h2 className="filter-label">Podcast series</h2><MultiSelect options={unique(rows.map(r=>r.series))} selected={series} onChange={setSeries} placeholder="All series" /></div>
