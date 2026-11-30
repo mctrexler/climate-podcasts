@@ -27,13 +27,13 @@ export default function PodcastEpisodes(){
  return <main className="p-6 space-y-6 explorer">
   <header className="collection-header">
    <p className="eyebrow">A curated collection from the Climatographers</p>
-   <h1>Climate Podcast Knowledge Base</h1>
+   <div className="collection-title"><img src="/podcast-illustration.svg" width="72" height="72" alt="" /><h1>Climate Podcast Knowledgebase</h1></div>
    <p className="collection-lead">Climate conversations selected for their relevance to a broad audience. Explore how ideas and debates across climate topics evolve over time.</p>
    <details className="collection-about">
     <summary>About the Climatographers and this collection</summary>
     <div className="about-content">
      <p>The Climatographers began working on climate change at the World Resources Institute in 1988 and founded the first U.S.-based climate risk advisory firm in 1991. They launched the Climatographers in 2012 to work on climate risk decision support and Climate Chess.</p>
-     <p><a href="https://theclimatographers.com/">Learn more about the Climatographers</a>.</p>
+     <p><a href="https://climatographer.com">Learn more about the Climatographers</a>.</p>
      <p>The Climatographers listen to a lot of climate podcasts as part of our ongoing tracking of climate risk and our Climate Chess thinking. Many episodes offer limited new insight or speak to a very narrow audience. Here we select the conversations we think will be useful to a relatively broad audience.</p>
      <p>Together, these episodes make it possible to explore how conversations about numerous climate topics are evolving over time: which ideas gain traction, where disagreements persist, and how responses change as new evidence and events emerge.</p>
      <h2>Explore the collection</h2>
@@ -43,10 +43,6 @@ export default function PodcastEpisodes(){
      <h2 id="listen-heading">Listen on your preferred platform</h2>
      <p>People use different podcast platforms, so we haven’t linked episodes to a single player. Search your preferred app for the series and episode title, using the month and year shown to find the right episode.</p>
     </section>
-    <section aria-labelledby="transcripts-heading">
-     <h2 id="transcripts-heading">Go deeper with full transcripts</h2>
-     <p>We start with full episode transcripts, rather than short show descriptions. The transcripts also underpin our Gemini / NotebookLM notebooks for more in-depth analysis, connections across episodes, and storytelling around specific climate topics.</p>
-    </section>
      </div>
      <p className="collection-note">This is a selective collection, not a comprehensive podcast directory. AI-assisted summaries help you decide what to listen to; the full episodes provide the complete discussion.</p>
     </div>
@@ -54,7 +50,7 @@ export default function PodcastEpisodes(){
    <div className="updates-panel">
     <div>
      <h2>Know when there's something new to explore</h2>
-     <p>Get email updates about new additions to our knowledge bases so you'll know when to visit our <a href="https://linkedin-knowledgebase.vercel.app/">Climate Change on LinkedIn Knowledge Base</a>, our Climate Podcast Knowledge Base, or our coming-soon Climate Books Knowledge Base.</p>
+     <p>Get email updates about new additions to our knowledgebases so you'll know when to visit our <a href="https://linkedin-knowledgebase.vercel.app/">Climate Change on LinkedIn Knowledgebase</a>, our Climate Podcast Knowledgebase, or our coming-soon Climate Books Knowledgebase.</p>
     </div>
     <a className="updates-cta" href="https://climatographer.optin.com/forms/a4cf10a5-03c1-4779-8f3c-af81d3ebd134" target="_blank" rel="noopener noreferrer">Get email updates<span className="sr-only"> (opens signup form in a new tab)</span></a>
    </div>
