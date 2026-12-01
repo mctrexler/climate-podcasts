@@ -50,7 +50,7 @@ export default function PodcastEpisodes(){
    <div className="updates-panel">
     <div>
      <h2>Know when there's something new to explore</h2>
-     <p>Get email updates about new additions to our knowledgebases so you'll know when to visit our <a href="https://linkedin-knowledgebase.vercel.app/">Climate Change on LinkedIn Knowledgebase</a>, our Climate Podcast Knowledgebase, or our coming-soon Climate Books Knowledgebase.</p>
+     <p>Get email updates about new additions to our knowledgebases so you'll know when to visit our <a href="https://linkedin-knowledgebase.vercel.app/">Climate Change on LinkedIn Knowledgebase</a>, our Climate Podcast Knowledgebase, or our <a href="https://climate-books.vercel.app/">Climate Books Knowledgebase</a>.</p>
     </div>
     <a className="updates-cta" href="https://climatographer.optin.com/forms/a4cf10a5-03c1-4779-8f3c-af81d3ebd134" target="_blank" rel="noopener noreferrer">Get email updates<span className="sr-only"> (opens signup form in a new tab)</span></a>
    </div>
